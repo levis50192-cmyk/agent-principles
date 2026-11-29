@@ -5,6 +5,7 @@
 | 集 | 狀態 | 檔案 |
 |---|---|---|
 | 太空洗衣機：在太空用滾筒洗衣機會怎樣？ | 初版影片 | `space-washer.mp4`、`src/Space.tsx`、`space_audio.py` |
+| 太空洗衣機（3D 寫實版，24 秒） | 影片 | `space-washer-3d.mp4`、`src/SpaceReal.tsx`、`space_audio_3d.py`（在 3D 專案以 @remotion/three 渲染） |
 | 子彈丟進洗衣機一直脫水會爆炸嗎？ | 示意圖 | `previews/bullet/`、`src/Bullet.tsx` |
 | 洗衣機塞滿衛生紙會怎樣？ | 示意圖 | `previews/toilet-paper/`、`src/Paper.tsx` |
 
