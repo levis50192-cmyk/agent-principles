@@ -17,3 +17,9 @@
 - 滾筒洗衣機靠衣服被帶高後摔落拍打來洗；微重力下衣服不會掉落。
 - 角動量守恆：機身沒固定時，滾筒轉向一邊，機身會往反方向轉。
 - 脫水靠旋轉產生的離心效果，不需要重力（NASA 也有利用旋轉做人工重力的洗碗機概念）。
+
+## 解說版樣板（15 秒示範）
+`space-washer-explainer.mp4`、`src/Explainer.tsx`：上方固定標題、中間米色紙張主畫面、四格漫畫＋標籤＋印章、下方字幕。換主題只要換內容。
+
+## 卡通角色＋3D 世界（示意圖）
+`previews/toon-world/`、`src/toon-world/WasherToon.tsx`：墨線、景深、調色的做法參考 mromidev/claude-animated-shorts（MIT）。
