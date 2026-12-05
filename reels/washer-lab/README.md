@@ -23,3 +23,7 @@
 
 ## 卡通角色＋3D 世界（示意圖）
 `previews/toon-world/`、`src/toon-world/WasherToon.tsx`：墨線、景深、調色的做法參考 mromidev/claude-animated-shorts（MIT）。
+
+## 互動短劇版（space-washer-skit.mp4）
+- `src/toon-world/WasherSkit.tsx`：太空人和洗衣機的互動短劇，30 秒，用 toon-world 管線渲染（Remotion + three，軟體 GL 約 11 秒一格，分兩段渲染再接起來）。
+- `src/toon-world/skit_audio.py`：用 numpy 合成的配樂、音效和對話泡泡的嘰喳聲。
